@@ -3,7 +3,7 @@ const experiences = [
     company: "LaWaveDesign",
     abbr: "LW",
     role: "Fullstack Web Developer",
-    period: "Feb 2016 � Okt 2017",
+    period: "Feb 2016 - Okt 2017",
     duration: "1 yr 9 mos",
     description:
       "Membangun website untuk klien di berbagai industri mulai dari company profile hingga e-commerce sederhana.",
@@ -15,7 +15,7 @@ const experiences = [
     company: "Truvel",
     abbr: "TR",
     role: "Fullstack Web Developer",
-    period: "Nov 2017 � Jun 2018",
+    period: "Nov 2017 - Jun 2018",
     duration: "8 mos",
     description:
       "Mengembangkan platform pemesanan perjalanan dan sistem manajemen paket wisata berbasis web.",
@@ -51,7 +51,7 @@ const experiences = [
     company: "PT Makmur Prima Trading",
     abbr: "MP",
     role: "Frontend Web Developer",
-    period: "Dec 2020 � Sep 2023",
+    period: "Dec 2020 - Sep 2023",
     duration: "2 yrs 10 mos",
     description:
       "Mengembangkan sistem internal perusahaan trading, dashboard monitoring, dan integrasi data bisnis.",
@@ -63,7 +63,7 @@ const experiences = [
     company: "Axa Mandiri Financial Services",
     abbr: "AM",
     role: "Frontend Web Developer",
-    period: "Okt 2023 � Sekarang",
+    period: "Okt 2023 - Sekarang",
     duration: "Ongoing",
     description:
       "Membangun antarmuka web sales tools dan berbagai aplikasi internal, serta mengintegrasikan sistem lintas divisi untuk mendukung operasional bisnis asuransi jiwa skala nasional.",
